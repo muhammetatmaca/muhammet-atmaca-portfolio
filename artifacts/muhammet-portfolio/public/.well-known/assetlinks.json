@@ -161,18 +161,6 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.virelon.ascii",
-      "sha256_cert_fingerprints": [
-        "14:6D:E9:7F:0E:52:D7:19:85:49:A6:49:18:40:91:3C:76:5E:44:83:B1:5E:9B:45:9F:8B:78:2F:32:89:4E:9F"
-      ]
-    }
-  },
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
       "package_name": "com.virelon.blockscroll",
       "sha256_cert_fingerprints": [
         "14:6D:E9:7F:0E:52:D7:19:85:49:A6:49:18:40:91:3C:76:5E:44:83:B1:5E:9B:45:9F:8B:78:2F:32:89:4E:9F"
